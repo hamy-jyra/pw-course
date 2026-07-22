@@ -1,0 +1,4 @@
+git init: khởi tạo 1 repository local
+git add <file_name>: add file mong muốn vào staging area (vùng chứa các file sẵn sàng đưa qua repository)
+git add .: add tất cả các file (new và update) vào staging area
+git commit -m "message": đưa các file trong vùng staging sang local repository

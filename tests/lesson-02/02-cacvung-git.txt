@@ -1,0 +1,7 @@
+a. local area
+b. khởi tạo local repo, các file sẽ được chuyển sang vùng working directory
+c. các file vẫn nằm ở working directory, vì chưa đc add vào staging
+d. file 1 đc chuyển qua vùng staging, file 2 và 3 ở working directory
+e. file 1 được chuyển tiếp qua local repository ( vì hiện tại staging chỉ chứa file do lệnh ở d),
+file 2, 3 ở working
+f. file 1 trg local repository, file 2 và 3 trong working directory
